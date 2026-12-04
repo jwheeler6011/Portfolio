@@ -1,0 +1,29 @@
+h1 {
+    color: #ff0000;
+    text-align: center;
+    margin-top: 200px;
+}
+
+square-list {
+    list-style-type: square;
+}
+
+li {
+  list-style: none;     /* Removes the default bullet point */
+  width: 150px;         /* Define any width you want */
+  aspect-ratio: 1 / 1;  /* Forces the height to exactly equal the width */
+  background-color: #e7ff7b; 
+  margin-bottom: 10px;
+  font-family: "Brush Script MT", sans-serif;  /* Optional: Adds some padding inside the list item */
+}
+
+div {
+    background-color: #e7ff7b;
+    font-family: "Brush Script MT", sans-serif;
+    width: 150px;         /* Define any width you want */
+    height: 150px;        /* Define any height you want */
+}
+
+p {
+    font-family: "Brush Script MT", sans-serif;
+}

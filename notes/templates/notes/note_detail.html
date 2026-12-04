@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load static %}
+{%block content%}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="{% static 'notes/styles.css' %}">
+    <title>Note Detail</title>
+</head>
+<body>
+    <div>
+        <h1>{{ note.title }}</h1>
+        <p>{{ note.content }}</p>
+    </div>
+    <button onclick="window.location.href='{% url 'note_list' %}'">Back to Notes</button>
+</body>
+</html>
+{% endblock %}
